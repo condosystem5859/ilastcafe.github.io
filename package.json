@@ -1,0 +1,35 @@
+{
+  "name": "ilast-logitech-website",
+  "version": "1.0.0",
+  "description": "A website for Ilast Logitech Computers showcasing services, team, and contact information.",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "build": "echo 'Build process not defined'",
+    "test": "echo 'No tests defined'"
+  },
+  "keywords": [
+    "website",
+    "ilast",
+    "logitech",
+    "computers",
+    "services"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "live-server": "^1.2.1"
+  },
+  "devDependencies": {},
+  "homepage": "https://yourwebsite.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ilast-logitech-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/ilast-logitech-website/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
