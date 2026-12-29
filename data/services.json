@@ -1,0 +1,1 @@
+<!-- This directory holds images used in the website, such as logos, backgrounds, and other visual elements. -->
